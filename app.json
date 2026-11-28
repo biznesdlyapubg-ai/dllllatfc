@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "LiveTracker",
+    "slug": "live-tracker",
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "com.example.livetracker",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Нужен доступ к геопозиции для отображения на карте.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Нужен фоновый доступ, чтобы друзья видели вас в реальном времени.",
+        "UIBackgroundModes": ["location"]
+      }
+    },
+    "android": {
+      "package": "com.example.livetracker",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Разрешить отслеживание геопозиции в фоне.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}
